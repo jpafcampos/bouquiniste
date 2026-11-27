@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Estante</title>
+  <meta name="theme-color" content="#1f4a3c">
+  <meta name="description" content="Organizador pessoal de livros e leituras">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Estante</h1>
+    <span id="topbar-sub" class="muted"></span>
+  </header>
+
+  <main id="view"></main>
+
+  <div id="sheet" class="sheet" hidden></div>
+  <div id="toast" class="toast" hidden></div>
+
+  <nav class="tabbar" id="tabbar">
+    <button data-tab="estante" class="active">
+      <svg viewBox="0 0 24 24"><path d="M4 4h3v16H4zM9 4h3v16H9zM14.5 4.6l2.9-.8 4.1 15.5-2.9.8z"/></svg>
+      <span>Estante</span>
+    </button>
+    <button data-tab="autor">
+      <svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M14.5 14.5 20 20" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <span>Por autor</span>
+    </button>
+    <button data-tab="escanear">
+      <svg viewBox="0 0 24 24"><path d="M3 5h2v14H3zM7 5h1v14H7zM10 5h2v14h-2zM14 5h1v14h-1zM17 5h1v14h-1zM20 5h1v14h-1z"/></svg>
+      <span>Escanear</span>
+    </button>
+    <button data-tab="mais">
+      <svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg>
+      <span>Mais</span>
+    </button>
+  </nav>
+
+  <script src="lib/dexie.min.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
